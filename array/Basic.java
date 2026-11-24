@@ -145,14 +145,7 @@ public class Basic {
 
     public static void main(String[] args) {
 
-        int[] nums1 = { 1, 2, 3, 0, 0, 0 };
-        int[] nums2 = { 2, 5, 6 };
-
-        int m = 3;
-        int n = 3;
-
-        mergeArray(nums1, m, nums2, n);
-
-        System.out.println(java.util.Arrays.toString(nums1));
+        long num=4;
+        System.out.println(num);
     }
 }

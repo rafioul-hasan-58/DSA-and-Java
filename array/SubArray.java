@@ -14,8 +14,23 @@ public class SubArray {
         System.out.println(maxSum);
     }
 
+    static void printSubArray(int[] nums) {
+        int n = nums.length;
+        int maxSum = Integer.MIN_VALUE;
+        for (int st = 0; st < n; st++) {
+            int currSum = 0;
+            for (int end = st; end < n; end++) {
+                currSum += end;
+                maxSum = Math.max(maxSum, currSum);
+            }
+
+        }
+        System.out.println(maxSum);
+    }
+
     public static void main(String[] args) {
-        int[] arr = { 1, -2, 2, -6, 3, -4 };
-        maxSubArray(arr);
+        int[] arr = { 1, 2, 3, 4, 5 };
+        printSubArray(arr);
+        // maxSubArray(arr);
     }
 }
