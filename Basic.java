@@ -59,9 +59,35 @@ public class Basic {
 
     }
 
+    static int rotatedSortedArray(int[] nums, int tar) {
+        int str = 0;
+        int end = nums.length - 1;
+        while (str <= end) {
+            int mid = str + (end - str) / 2;
+            if (nums[mid] == tar) {
+                return mid;
+            }
+            if (nums[str] <= nums[mid]) {// left start
+                if (nums[str] <= tar && tar <= nums[mid]) {
+                    end = mid - 1;
+                } else {
+                    str = mid + 1;
+                }
+            } else {// right start
+                if (nums[mid] <= tar && tar <= nums[end]) {
+                    str = mid + 1;
+                } else {
+                    end = mid - 1;
+                }
+            }
+        }
+        return -1;
+
+    }
+
     public static void main(String[] args) {
-        int[] arr = { 1, 4, 7, 9, 23, 45, 55, 86, 1096 };
-        int tar = 5;
-        System.out.println(binarySearch(arr, tar));
+        int[] arr = { 4, 5, 6, 7, 0, 1, 2 };
+        int tar = 2;
+        System.out.println(rotatedSortedArray(arr, tar));
     }
 }
