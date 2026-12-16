@@ -1,6 +1,28 @@
 import java.util.ArrayList;
 import java.util.Collections;
 
+class CV {
+    String name;
+    private int age;
+
+    CV(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    // getter
+    void getNameAndAge() {
+        System.out.println("Name is: " + name);
+        System.out.println("Age is: " + age);
+    }
+
+    // setter
+    void setAge(int age) {
+        this.age = age;
+    }
+
+}
+
 public class Basic {
     static void mostwater(int[] height) {
 
@@ -86,8 +108,14 @@ public class Basic {
     }
 
     public static void main(String[] args) {
-        int[] arr = { 4, 5, 6, 7, 0, 1, 2 };
-        int tar = 2;
-        System.out.println(rotatedSortedArray(arr, tar));
+        // int[] arr = { 4, 5, 6, 7, 0, 1, 2 };
+        // int tar = 2;
+        // System.out.println(rotatedSortedArray(arr, tar));
+
+        CV cv1 = new CV("Mito", 16);
+        CV cv2 = new CV("Sourob", 20);
+        cv1.setAge(12);
+        cv1.getNameAndAge();
+        cv2.getNameAndAge();
     }
 }
